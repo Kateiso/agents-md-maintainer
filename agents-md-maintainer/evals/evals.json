@@ -1,0 +1,23 @@
+{
+  "skill_name": "agents-md-maintainer",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "这个仓库只有 CLAUDE.md，没有 AGENTS.md。请帮我迁移成新的 AGENTS.md，并删掉过时规则。",
+      "expected_output": "读取旧 CLAUDE.md，提炼有效规则到新的 AGENTS.md，说明 AGENTS.md 以后是单一真源。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "全局 AGENTS.md 里面混进了项目专属路径和临时结论，帮我整理一下。",
+      "expected_output": "保留跨项目通用规则，移除或迁出项目专属事实，并保持文档简短。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "仓库刚重构过，AGENTS.md 的文件索引和命令都过时了，请最小改动更新。",
+      "expected_output": "刷新项目级 AGENTS.md 中的结构、命令和约束，避免无关扩写。",
+      "files": []
+    }
+  ]
+}
